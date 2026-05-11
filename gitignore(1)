@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local outputs (NOT the saved model files — those need to ship)
+eval_results.pkl
+_smoke/
+forecast_*.csv
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
